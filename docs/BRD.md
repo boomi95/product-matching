@@ -56,7 +56,7 @@ The original approach changed two steps. Search became guided: Claude received t
 | Accept only right matches | Right matches among accepted matches | Not quoted | 95% *(proposed)* |
 | Find most matches | Right matches found among those that exist | About 50% more matches than before. Share of all possible matches not known | 85% *(proposed)* |
 | Read fewer pages | Pages opened for each product | Substantially better, not quantified | Below 10 *(proposed)* |
-| Reduce checking by hand | Products checked by a person | No person in the matching step | 5% sample *(proposed)* |
+| Reduce checking by hand | Products checked by a person | No person in the matching step. The author and the customer checked the new matches afterwards | 5% sample *(proposed)* |
 
 **Non-goals:** setting prices, matching private or signed-in pages, and matching by image.
 
@@ -85,7 +85,7 @@ The original approach changed two steps. Search became guided: Claude received t
 | FR-9 | Do not guess | A missing important detail gives "Not enough details" | Must | Demo |
 | FR-10 | Show the reason | Each result lists the details of both products | Must | Demo |
 | FR-11 | Export | The match list can be opened in Excel | Should | Demo |
-| FR-12 | Check a sample by hand | A person reviews 5% of matches each month | Should | Proposed |
+| FR-12 | Check matches by hand | The author checked random samples of the new matches, and the customer also checked. Next: a person reviews 5% each month | Should | Checks: Live. Monthly 5%: Proposed |
 | FR-13 | Watch for changes | A changed or removed page is matched again | Should | Proposed |
 
 ## 6. Non-functional requirements
